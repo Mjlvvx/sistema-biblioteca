@@ -8,7 +8,7 @@ Prototipo de base de datos relacional en SQL diseñado para gestionar la informa
 * **Tecnología:** SQL (base de datos relacional).
 * **Estructura del repositorio:**
   * `database/`: Carpeta con los scripts SQL (estructura de tablas e inserción de datos).
-  * `schema_biblioteca.sql`: Estructura de base de datos y tablas de la biblioteca universitaria.`
+  * `schema_biblioteca.sql`: Estructura de base de datos y tablas de la biblioteca universitaria.
   * `README.md`: Documentación general del proyecto.
 
 ## Cómo utilizarlo
